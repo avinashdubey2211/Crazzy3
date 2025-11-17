@@ -1,6 +1,7 @@
 import { Search,  } from "lucide-react";
 import { FaUserAlt, FaShoppingCart, FaHeart, FaMapMarkerAlt } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
+import Header from "../Header/Header";
 
 
 export default function Navbar() {
@@ -82,19 +83,7 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Bottom white section */}
-        <section
-          className="bg-white  text-black font-semibold 
-        flex justify-center gap-10 py-2 text-sm shadow-md shadow-amber-400 shadow-b-lg relative z-10"
-        >
-          <a href="#">Books & More</a>
-          <a href="#">Mobiles & Tablets</a>
-          <a href="#">TVs & Electronics</a>
-          <a href="#">Laptop & Accessories</a>
-          <a href="#">Computer & Peripherals</a>
-          <a href="#">Smart Technology</a>
-          <a href="#">Mobile Accessories</a>
-        </section>
+<Header/>       
       </section>
     </div>
   );
